@@ -1,0 +1,14 @@
+{
+  "01": ["package.json", "package-lock.json", "tsconfig.json", "vite.config.ts", "index.html", "src/main.ts", "src/setupTests.ts", "src/checkpoints/step01-toolchain.test.ts"],
+  "02": ["public/data/chez-maman-suzanne.json", "src/lib/menu.ts", "src/lib/money.ts", "src/checkpoints/helpers.ts", "src/checkpoints/step02-data.test.ts"],
+  "03": ["public/menu.html", "public/menu.css", "src/checkpoints/step03-mpa.test.ts"],
+  "04": ["src/lib/crp.ts", "src/checkpoints/step04-crp.test.ts"],
+  "05": ["src/lab/event-loop.ts", "src/checkpoints/step05-event-loop.test.ts"],
+  "06": ["src/lab/long-task.ts", "src/checkpoints/step06-long-task.test.ts"],
+  "07": ["src/lib/load-menu.ts", "src/checkpoints/dev-server.ts", "src/checkpoints/step07-fetch.test.ts"],
+  "08": ["src/lib/text.ts", "src/menu/render-dom.ts", "src/main.ts", "src/checkpoints/step08-render.test.ts", "src/checkpoints/step08-main.test.ts"],
+  "09": ["src/lib/request-log.ts", "src/checkpoints/step09-inspect.test.ts"],
+  "10": ["src/menu/render-html.ts", "scripts/ssr.ts", "src/checkpoints/step10-ssr.test.ts"],
+  "11": ["src/checkpoints/step11-compare.test.ts"],
+  "12": [".gitignore", "README.md", "src/checkpoints/step12-git.test.ts"]
+}

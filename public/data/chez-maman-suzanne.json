@@ -1,0 +1,57 @@
+{
+  "vendor": {
+    "id": "7c737e75-653f-5210-b357-ab642d777bf6",
+    "name": "Chez Maman Suzanne",
+    "kind": "tourne-dos (eatery)",
+    "phone": "600100001",
+    "opensAt": "06:30",
+    "closesAt": "21:00"
+  },
+  "market": {
+    "id": "38a58f1e-3b7a-558f-a511-d9ba713afedf",
+    "name": "Marché de Mboppi",
+    "quarter": "Mboppi"
+  },
+  "items": [
+    {
+      "id": "c0179be2-e631-5719-aa93-d6b2389c37b9",
+      "type": "Meal",
+      "name": "Ndolè plantain",
+      "priceFcfa": 1500,
+      "available": true,
+      "portion": "SINGLE",
+      "spicy": true,
+      "servedHot": true
+    },
+    {
+      "id": "997379ed-830b-5a58-9ea8-03c60a713afe",
+      "type": "Meal",
+      "name": "Eru et water-fufu",
+      "priceFcfa": 1200,
+      "available": true,
+      "portion": "SINGLE",
+      "spicy": true,
+      "servedHot": true
+    },
+    {
+      "id": "f0179296-aacb-511a-8021-8854637c4232",
+      "type": "Meal",
+      "name": "Koki et plantain",
+      "priceFcfa": 800,
+      "available": true,
+      "portion": "SINGLE",
+      "spicy": false,
+      "servedHot": true
+    },
+    {
+      "id": "ddf5705c-6d4a-57ba-9b79-815681850fa0",
+      "type": "Meal",
+      "name": "Beignets-haricot-bouillie",
+      "priceFcfa": 500,
+      "available": true,
+      "portion": "SINGLE",
+      "spicy": false,
+      "servedHot": true
+    }
+  ]
+}
